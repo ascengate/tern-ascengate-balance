@@ -1,0 +1,45 @@
+[manifest]
+name = "Ascengate Balance"
+description = "Shows your Ascengate balance in the widget bar."
+
+[widget]
+title = "Ascengate balance"
+description = "Available balance, or the key's remaining limit when that is lower"
+key_limit = "key limit"
+set_up = "Set up"
+set_up_hint = "Click to enter your Ascengate API key"
+loading = "Loading…"
+unavailable = "Balance unavailable"
+
+[row]
+available = "Available"
+key_remaining = "Key limit left"
+balance = "Account balance"
+pending = "Pending charges"
+
+[note]
+empty = "No funds left: requests are blocked."
+key_limit = "This key runs out before the balance."
+
+[error]
+unauthorized = "The API key is invalid or revoked."
+forbidden = "The account is blocked."
+timeout = "The balance request timed out."
+network = "The balance service is unreachable."
+http = "The balance request failed."
+bad_response = "The balance service sent an unexpected response."
+
+[cmd]
+key = "Set Ascengate API key"
+base_url = "Set Ascengate base URL"
+refresh = "Refresh Ascengate balance"
+forget = "Forget saved Ascengate settings"
+
+[prompt]
+key = "API key"
+base_url = "Base URL (empty restores the default)"
+
+[toast]
+bad_url = "Not an http(s) URL"
+key_not_saved = "Could not save the key"
+key_not_cleared = "Could not clear the key"

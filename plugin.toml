@@ -1,0 +1,8 @@
+schema = 1
+id = "ascengate-balance"
+name = "Ascengate Balance"
+version = "0.1.0"
+description = "Shows your Ascengate balance in the widget bar."
+icon = "gauge"
+window = "window.luau"
+default_locale = "en"

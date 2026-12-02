@@ -1,0 +1,45 @@
+[manifest]
+name = "Баланс Ascengate"
+description = "Показывает баланс Ascengate в панели виджетов."
+
+[widget]
+title = "Баланс Ascengate"
+description = "Доступный баланс или остаток лимита ключа, если он меньше"
+key_limit = "лимит ключа"
+set_up = "Настроить"
+set_up_hint = "Нажмите, чтобы ввести ключ API Ascengate"
+loading = "Загрузка…"
+unavailable = "Баланс недоступен"
+
+[row]
+available = "Доступно"
+key_remaining = "Лимит ключа"
+balance = "Баланс аккаунта"
+pending = "Отложено"
+
+[note]
+empty = "Средства кончились, запросы блокируются."
+key_limit = "Лимит ключа закончится раньше баланса."
+
+[error]
+unauthorized = "Ключ API неверный или отозван."
+forbidden = "Аккаунт заблокирован."
+timeout = "Запрос баланса не уложился в таймаут."
+network = "Сервис баланса недоступен."
+http = "Запрос баланса не удался."
+bad_response = "Сервис баланса прислал неожиданный ответ."
+
+[cmd]
+key = "Указать ключ API Ascengate"
+base_url = "Указать базовый URL Ascengate"
+refresh = "Обновить баланс Ascengate"
+forget = "Забыть сохранённые настройки Ascengate"
+
+[prompt]
+key = "Ключ API"
+base_url = "Базовый URL (пусто — вернуть значение по умолчанию)"
+
+[toast]
+bad_url = "Это не URL http(s)"
+key_not_saved = "Не удалось сохранить ключ"
+key_not_cleared = "Не удалось удалить ключ"
