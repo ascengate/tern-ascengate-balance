@@ -11,11 +11,21 @@ Ascengate balance widget for [Tern](https://stencil.so/tern). Same idea as `dsh-
 
 ```sh
 tern plugin install github.com/ascengate/tern-ascengate-balance
-# or a local checkout, reloaded on every save:
+# or a local checkout:
 tern plugin link /path/to/tern-ascengate-balance
 ```
 
-Then place the widget: palette › **Edit widgets…** › **Ascengate balance**. Plugins must be on (`"plugins": true` in Tern's `settings.json`, the default).
+Plugins must be on (`"plugins": true` in Tern's `settings.json`; with `false` the plugin shows as disabled).
+
+## Show the widget
+
+**Installing the plugin does not put anything on screen.** A plugin only offers a widget; you place it yourself, otherwise the balance is not visible anywhere.
+
+1. Open the palette and run **Edit widgets…**.
+2. Add **Ascengate balance** (in a Russian UI: **Баланс Ascengate**) to the bar.
+3. If the bar is not visible at the bottom of the window, show it with ⌘J (Ctrl+Alt+Shift+J off macOS).
+
+Until a key is saved the widget reads "Set up" (**Настроить**); click it or follow [Key and URL](#key-and-url). Hover the widget for the details card, click it to refresh now.
 
 ## Key and URL
 
